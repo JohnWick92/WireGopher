@@ -59,7 +59,3 @@ func LogInfo(msg string) {
 		slog.Error("Failed to send syslog", "err", err)
 	}
 }
-
-func LogAuth() {}
-
-func LogLogout() {}
